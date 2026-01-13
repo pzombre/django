@@ -481,7 +481,7 @@ Miscellaneous
 * The minimum supported version of ``asgiref`` is increased from 3.8.1 to
   3.9.1.
 
-* :meth:`~Field.pre_save` may be called more than once during
+* :meth:`~django.db.models.Field.pre_save` may be called more than once during
   ``Model.save()``, so custom field implementations should ensure that
   ``pre_save()`` is idempotent and free of other side effects.
 
