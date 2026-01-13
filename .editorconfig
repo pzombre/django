@@ -1,5 +1,3 @@
-# https://editorconfig.org/
-
 root = true
 
 [*]
@@ -9,29 +7,24 @@ insert_final_newline = true
 trim_trailing_whitespace = true
 end_of_line = lf
 charset = utf-8
-
 # Docstrings and comments use max_line_length = 79
+
 [*.py]
 max_line_length = 88
 
-# Use 2 spaces for the HTML files
 [*.html]
 indent_size = 2
 
 [**/admin/js/vendor/**]
-indent_style = ignore
-indent_size = ignore
+indent_style = space
 
-# Minified JavaScript files shouldn't be changed
 [**.min.js]
-indent_style = ignore
-insert_final_newline = ignore
+indent_style = space
+insert_final_newline = true
 
-# Makefiles always use tabs for indentation
 [Makefile]
 indent_style = tab
 
-# Batch files use tabs for indentation
 [*.bat]
 indent_style = tab
 
@@ -40,3 +33,4 @@ max_line_length = 79
 
 [*.yml]
 indent_size = 2
+
