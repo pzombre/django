@@ -412,12 +412,6 @@ Miscellaneous
   ``null``, to match the behavior of :lookup:`exact=None <exact>` on key
   transforms. Previously, it was interpreted as an :lookup:`isnull` lookup.
 
-* For new model instances, ``Field.pre_save()`` may be called more than once
-  during ``Model.save()``, so custom field implementations should ensure that
-  ``pre_save()`` is idempotent and free of side effects.
-
-
-
 .. _deprecated-features-6.1:
 
 Features deprecated in 6.1
